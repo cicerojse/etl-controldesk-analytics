@@ -2,7 +2,8 @@
 
 Projeto de **Engenharia de Dados e Analytics** desenvolvido em Python para extrair, limpar, transformar e visualizar dados operacionais de chamados de TI (ITSM) oriundos do **IBM Control Desk**.
 
----
+<img width="1911" height="951" alt="image" src="https://github.com/user-attachments/assets/ac37bd34-131e-4965-a074-a56cff825e0b" />
+
 
 ## 🎯 Objetivo do Projeto
 Transformar exportações brutas e complexas do Control Desk (com mais de 170 colunas, variações de encoding, separadores e formatos de data mistos) em uma base analítica limpa e confiável para acompanhamento executivo de **volume, SLA, produtividade, sazonalidade e gargalos operacionais**.
